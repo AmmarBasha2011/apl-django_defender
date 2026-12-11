@@ -1,0 +1,20 @@
+{
+  "name": "django_defender",
+  "package": "django-defender",
+  "version": "1.0.0",
+  "title": "مكتبة django_defender للغة APL",
+  "description": "مكتبة defender للغة APL. كلمات عربية للغة APL تلف حزمة defender.",
+  "entry": "django_defender_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-defender"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_defender"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_defender"
+}
